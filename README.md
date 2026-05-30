@@ -11,11 +11,11 @@ Supports **Caddy** (built-in ACME), **certbot**, and **acme.sh** — with Cloudf
 <table>
   <tr>
     <td align="center">
-      <img src="screenshots/dashboard.png" alt="Dashboard" width="100%"/><br/>
+      <img src="screenshots/dashboard.PNG" alt="Dashboard" width="100%"/><br/>
       <sub><b>Dashboard</b> — Overview cards, quick actions, and per-server stats</sub>
     </td>
     <td align="center">
-      <img src="screenshots/settings.png" alt="Settings" width="100%"/><br/>
+      <img src="screenshots/settings.PNG" alt="Settings" width="100%"/><br/>
       <sub><b>Settings</b> — Alerts, Discord webhook, Caddy config, and Cloudflare integration</sub>
     </td>
   </tr>
